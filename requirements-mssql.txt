@@ -1,0 +1,4 @@
+# Solo si vas a usar SQL Server (DB_ENGINE=mssql)
+-r requirements.txt
+mssql-django
+pyodbc

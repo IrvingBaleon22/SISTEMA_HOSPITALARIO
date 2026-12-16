@@ -1,0 +1,26 @@
+# Environment secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local databases and patient data
+db.sqlite3
+db.sqlite3-*
+*.sqlite3
+*.sqlite3-*
+media/
+
+# Python and Django artifacts
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.venv/
+venv/
+env/
+staticfiles/
+*.log
+
+# Local IDE and agent runtime configuration
+.vscode/
+.github/modernize/
